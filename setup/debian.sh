@@ -16,7 +16,6 @@ install_apps() {
         fonts-inconsolata \
         fzf \
         git \
-        git-delta \
         gnome-shell-extension-gpaste \
         gpaste \
         httpie \

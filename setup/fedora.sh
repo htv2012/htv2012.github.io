@@ -18,7 +18,6 @@ sudo dnf install -y bat
 sudo dnf install -y code
 sudo dnf install -y eza
 sudo dnf install -y fzf
-sudo dnf install -y git-delta
 sudo dnf install -y gnome-shell-extension-gpaste
 sudo dnf install -y google-chrome
 sudo dnf install -y gpaste

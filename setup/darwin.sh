@@ -23,7 +23,6 @@ brew install -y
     fzf \
     gh \
     git \
-    git-delta \
     hatch \
     httpie \
     jq \
