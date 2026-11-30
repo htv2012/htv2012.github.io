@@ -27,6 +27,8 @@ install_apps() {
     sudo apt install -y stow
     sudo apt install -y tmux
     sudo apt install -y tree
+    sudo apt install -y vim
+    sudo apt install -y vim-gtk3
     sudo apt install -y wl-clipboard
     sudo apt install -y xsel
     sudo apt install -y zsh
