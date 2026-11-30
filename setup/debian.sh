@@ -78,11 +78,6 @@ install_vscode() {
     sudo apt install -y code # or code-insiders
 }
 
-install_extras() {
-    # joplin
-    wget -O - https://raw.githubusercontent.com/laurent22/joplin/dev/Joplin_install_and_update.sh | bash
-}
-
 create_ssh_keys() {
     if [ ! -e ~/.ssh/id_rsa ]
     then
@@ -105,7 +100,6 @@ install_apps
 install_syncthing
 install_1password
 install_vscode
-install_extras
 create_ssh_keys
 setup_git_config
 
