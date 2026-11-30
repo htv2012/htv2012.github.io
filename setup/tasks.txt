@@ -1,1 +1,2 @@
 install private internet vpn
+install tailscale
