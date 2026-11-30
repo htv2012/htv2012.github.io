@@ -5,30 +5,29 @@ install_apps() {
     sudo apt upgrade -y
     sudo add-apt-repository universe
 
-    sudo apt install -y \
-        apt-transport-https \
-        bat \
-        bruno \
-        build-essential \
-        curl \
-        eza \
-        flatpak \
-        fonts-inconsolata \
-        fzf \
-        git \
-        gnome-shell-extension-gpaste \
-        gpaste \
-        httpie \
-        jq \
-        libfuse2 \
-        make \
-        openssh-server \
-        python3-venv \
-        ripgrep \
-        rsync \
-        tmux \
-        xsel \
-        zsh
+    sudo apt install -y apt-transport-https
+    sudo apt install -y bat
+    sudo apt install -y build-essential
+    sudo apt install -y curl
+    sudo apt install -y eza
+    sudo apt install -y flatpak
+    sudo apt install -y fonts-inconsolata
+    sudo apt install -y fzf
+    sudo apt install -y git
+    sudo apt install -y gnome-shell-extension-gpaste
+    sudo apt install -y httpie
+    sudo apt install -y jq
+    sudo apt install -y libfuse2
+    sudo apt install -y make
+    sudo apt install -y openssh-server
+    sudo apt install -y python3-venv
+    sudo apt install -y ripgrep
+    sudo apt install -y rsync
+    sudo apt install -y stow
+    sudo apt install -y tmux
+    sudo apt install -y wl-clipboard
+    sudo apt install -y xsel
+    sudo apt install -y zsh
 }
 
 install_syncthing() {
@@ -105,4 +104,4 @@ install_vscode
 install_extras
 create_ssh_keys
 setup_git_config
-
+sh linux/uv.sh
