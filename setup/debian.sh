@@ -108,4 +108,9 @@ install_vscode
 install_extras
 create_ssh_keys
 setup_git_config
-sh linux/uv.sh
+
+for script in linux/*.sh
+do
+    $script
+done
+

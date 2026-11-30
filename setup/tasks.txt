@@ -7,13 +7,13 @@ usermod -aG sudo <alias>
 
 
 change shell to zsh
-Shellcheck
-install vim-gtk3
-install go
 for linux/*.sh, only install if tool not found
 
 
 done
+install go
+Shellcheck
+install vim-gtk3
 Tree not found
 Install stow for debian
 In debian, need to install uv
