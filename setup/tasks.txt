@@ -6,11 +6,12 @@ usermod -aG sudo <alias>
 ```
 
 
-change shell to zsh
 for linux/*.sh, only install if tool not found
+install private internet vpn
 
 
 done
+change shell to zsh
 install go
 Shellcheck
 install vim-gtk3
