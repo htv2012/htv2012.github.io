@@ -7,8 +7,6 @@ usermod -aG sudo <alias>
 
 
 change shell to zsh
-Install stow for debian
-Tree not found
 Shellcheck
 install vim-gtk3
 install go
@@ -16,6 +14,8 @@ for linux/*.sh, only install if tool not found
 
 
 done
+Tree not found
+Install stow for debian
 In debian, need to install uv
 no package bruno, gpaste
 In debian, replace gpaste with wl-clipboard

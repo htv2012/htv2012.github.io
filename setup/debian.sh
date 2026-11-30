@@ -23,8 +23,10 @@ install_apps() {
     sudo apt install -y python3-venv
     sudo apt install -y ripgrep
     sudo apt install -y rsync
+    sudo apt install -y shellcheck
     sudo apt install -y stow
     sudo apt install -y tmux
+    sudo apt install -y tree
     sudo apt install -y wl-clipboard
     sudo apt install -y xsel
     sudo apt install -y zsh
