@@ -1,10 +1,25 @@
 #!/bin/sh
-
 # Install Rust and tools
 
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-PATH=$HOME/.cargo/bin:$PATH
+install_if_not_found(){
+    if ! which "$1" > /dev/null 2> /dev/null
+    then
+        echo cargo install "${2:-$1}"
+    fi
+}
 
-which eza || cargo install eza
-which http || cargo install httpie
-which rg || cargo install ripgrep
+if ! which rustc > /dev/null 2> /dev/null
+then
+    echo "============================================================"
+    echo "Install rust"
+    echo "============================================================"
+    
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+    PATH=$HOME/.cargo/bin:$PATH
+
+    install_if_not_found bat
+    install_if_not_found eza
+    install_if_not_found http httpie
+    install_if_not_found rg ripgrep
+fi
+
