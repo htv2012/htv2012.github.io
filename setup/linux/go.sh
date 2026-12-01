@@ -4,12 +4,8 @@ echo "============================================================"
 echo "Install Go"
 echo "============================================================"
 
-if [ -z "$1" ]
-then
-    echo "Please supply the path to the Golang installer "
-    echo "The download instruction is at https://go.dev/doc/install"
-    exit
-fi
+# Download the latest
+wget --directory-prefix=/tmp https://go.dev/dl/go1.27.4.linux-amd64.tar.gz
 
 if [ -d /usr/local/go ]
 then
@@ -17,5 +13,5 @@ then
     sudo rm -fr /usr/local/go
 fi
 
-sudo tar -C /usr/local -xzf "$1"
+sudo tar -C /usr/local -xzf /tmp/go1.27.4.linux-amd64.tar.gz
 
