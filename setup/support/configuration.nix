@@ -102,7 +102,6 @@
     pkgs._1password-gui
     pkgs.bat
     pkgs.chromedriver
-    pkgs.delta
     pkgs.eza
     pkgs.fzf
     pkgs.gawk

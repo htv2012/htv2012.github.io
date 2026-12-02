@@ -11,7 +11,6 @@ def main():
         ("bat", "batcat"),
         ("cc",),
         ("copier",),
-        ("delta",),
         ("eza",),
         ("fzf",),
         ("gcc",),

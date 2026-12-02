@@ -1,8 +1,20 @@
 #!/bin/sh
 
-# linux/uv.sh
+echo "============================================================"
+echo "Install uv"
+echo "============================================================"
 
-curl -LsSf https://astral.sh/uv/install.sh | sh
+tool_install() {
+    if ! which "$1" > /dev/null 2> /dev/null
+    then
+        uv tool install "$1"
+    fi
+}
 
-PATH=$HOME/.local/bin:$PATH
-uv tool install copier
+if ! which uv > /dev/null 2> /dev/null
+then
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    PATH=$HOME/.local/bin:$PATH
+    tool_install  copier
+fi
+
