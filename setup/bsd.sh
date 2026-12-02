@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 
 #
-# Setup for BSD (FreeBSD, GhostBSD, MidnightBSD, ...)
+# Setup for BSD (FreeBSD, GhostBSD, ...)
 #
 
 # Must be root to run
@@ -22,9 +22,12 @@ pkg install -y fzf
 pkg install -y git
 pkg install -y gmake
 pkg install -y hs-ShellCheck
+pkg install -y httpx
 pkg install -y joplin-desktop
+pkg install -y jq
 pkg install -y linux-brave
 pkg install -y python
+pkg install -y rio-terminal-emulator
 pkg install -y ripgrep
 pkg install -y rust
 pkg install -y stow
@@ -34,6 +37,7 @@ pkg install -y tmux
 pkg install -y tree
 pkg install -y uv
 pkg install -y vim
+pkg install -y vim-gtk3
 pkg install -y vscode
 pkg install -y zellij
 pkg install -y zsh
