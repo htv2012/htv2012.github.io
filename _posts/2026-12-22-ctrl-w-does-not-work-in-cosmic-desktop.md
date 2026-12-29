@@ -2,7 +2,7 @@
 layout: post
 title: Ctrl+W Does Not Work in Cosmic Desktop
 date: 2026-12-22
-categories: [linux, cosmic]
+tags: linux cosmic
 ---
 
 ![Compose Key Settings](/assets/images/disable-compose-key.png)
@@ -30,4 +30,3 @@ In order to disable the compose key:
 In the last step, I can select any key other than the right ctrl key,
 but I do not have any need for this feature, so I selected "None" to
 disable it.
-

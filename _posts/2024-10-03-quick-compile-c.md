@@ -2,7 +2,7 @@
 layout: post
 title: Quickly Compile Single-Source C/C++ File
 date: 2024-10-03
-categories: c
+tags: c
 ---
 
 I am re-learning C and C++ after so many years of coding in Python. To
@@ -38,5 +38,3 @@ my workflow quite a bit, which is now involves:
 For those times that I need a little more than just write the program
 and run, I will turn back to the trusty `Makefile`, but for most of my
 learning scenarios, the above workflow works well for me.
-
-

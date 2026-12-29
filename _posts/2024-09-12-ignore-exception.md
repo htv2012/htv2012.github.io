@@ -2,7 +2,7 @@
 layout: post
 title: How to Ignore Exception in Python
 date: 2024-09-12
-categories: python
+tags: python
 ---
 
 There are times when we want to ignore an exception. For example:

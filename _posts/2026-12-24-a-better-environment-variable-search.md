@@ -2,7 +2,7 @@
 layout: post
 title: A Better Environment Variable Search
 date: 2026-12-24
-categories: [linux, shell]
+tags: linux shell
 ---
 
 When we are in a Linux shell, we often need to search the environment

@@ -2,7 +2,7 @@
 layout: post
 title: How to Unpack an Archive Using Python
 date: 2024-09-15
-categories: python
+tags: python
 ---
 
 When coding in Python, we sometimes have the need to unpack an archive

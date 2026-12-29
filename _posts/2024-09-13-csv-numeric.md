@@ -2,7 +2,7 @@
 layout: post
 title: CSV - Convert Numeric Values
 date: 2024-09-13
-categories: python
+tags: python
 ---
 
 
@@ -99,4 +99,3 @@ that data into float.
 
 Also, for more flexibility, we might want to combine `csv` and `json`
 to convert more data types.
-
